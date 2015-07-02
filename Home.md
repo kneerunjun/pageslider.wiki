@@ -1,11 +1,10 @@
 ## Page Slider
 
-***
 Page slider is a modular custom control built in angular! Helps web developers to quickly insert a pagination control if the results are stored away in JS array. Page slider is lightweight and does not make an array of pagination nav-pills for each page number. Instead uses the prev/ next page to get to the desired page. 
 
 ## To make it work
 
-***
 * Parent scope ( controller or directive ) should have result set. 
 * Parent scope should implement logic for changing the page. Page slider makes no assumptions on what is displaying piece in the html. table / list , Page slider only notifies of the page movement and the index of the page to which it has to move to.
 
+### Pages in an array
