@@ -8,3 +8,8 @@ Page slider is a modular custom control built in angular! Helps web developers t
 * Parent scope should implement logic for changing the page. Page slider makes no assumptions on what is displaying piece in the html. table / list , Page slider only notifies of the page movement and the index of the page to which it has to move to.
 
 ### Pages in an array
+To best put it - it is an array that holds indices of the pages to be displayed. 
+`totalpages =[1,2,3,,4,5,6,7...]`
+`<page-slider`
+`totalpages="totalpages"`
+`></page-slider>`
