@@ -9,7 +9,12 @@ Page slider is a modular custom control built in angular! Helps web developers t
 
 ### Pages in an array
 To best put it - it is an array that holds indices of the pages to be displayed. 
+
 `totalpages =[1,2,3,,4,5,6,7...]`
+
+
 `<page-slider`
 `totalpages="totalpages"`
 `></page-slider>`
+
+this can serve as a bit of misnomer but the idea here is to remember that totalpages is not the count of pages to be managed by the page slider. :confused: sometime in the upcoming versions I might as well consider renaming this
