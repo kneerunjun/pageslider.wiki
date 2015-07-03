@@ -21,3 +21,11 @@ this can serve as a bit of misnomer but the idea here is to remember that totalp
 
 ### Current page
 Specifying the current page would involve just setting the ``currentpage`` attribute for the directive from the parent controller. 
+
+`<page-slider`
+`currentpage="currentpage"`
+`></page-slider>`
+
+
+### Moving pages
+Emitting calls to the parent, would be for the page slider to let the parent scope know to move to the next splice of data.Getting the next splice of the data is ofcourse not the responsibility of the page slider, but emitting the calls certainly is
