@@ -29,3 +29,10 @@ Specifying the current page would involve just setting the ``currentpage`` attri
 
 ### Moving pages
 Emitting calls to the parent, would be for the page slider to let the parent scope know to move to the next splice of data.Getting the next splice of the data is ofcourse not the responsibility of the page slider, but emitting the calls certainly is. The page slider directive emits the calls and splicing is then take up by the controller and the filter together
+
+
+and here is how the directive gets plugged with the controller in the HTML
+
+`<page-slider totalpages="totalpages"`
+                     `currentpage="currpage"`
+                     `gotopage="gotopage()"></page-slider>`
